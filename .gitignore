@@ -1,0 +1,21 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv
+env/
+
+# C++ build outputs
+build/
+*.out
+*.exe
+*.obj
+*.pdb
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
